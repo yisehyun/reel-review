@@ -48,7 +48,7 @@ Aside를 쓰면 `scripts/check_dm.py`를 먼저 돌려 새 메시지가 있을 �
 
 - `reports/`: 별점, 한 줄 평, 주장별 확인 결과
 - `runs/`: 릴스별 실행 기록
-- `saved/`: 쇼핑, 여행지처럼 판정 없이 모아둔 릴스
+- `saved/`: 주제별 폴더. 릴스마다 한 파일이 있고 `saved/README.md`에 주제별 목록이 있습니다. `instagram_collections: true`면 인스타그램 '저장됨'의 같은 이름 컬렉션에도 넣습니다.
 - `later.md`: 나중에 해볼 것
 - `queue.md`: 예약 실행이 찾은 릴스와 승인 기다리는 일
 

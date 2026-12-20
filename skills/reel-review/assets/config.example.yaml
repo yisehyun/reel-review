@@ -14,11 +14,14 @@ browser: claude-in-chrome
 # 명령마다 붙일 옵션. Aside 프로필을 지정할 때만 쓴다.
 browser_options: ""
 
-# 판정하지 않고 모아둘 릴스의 분류. saved/ 아래 폴더 이름이 된다.
+# 릴스를 나눌 주제. saved/ 아래 폴더 이름이 되고, 인스타그램 컬렉션 이름으로도 쓴다.
 saved_categories:
-  - 쇼핑
-  - 생활
+  - AI_도구
   - 이직_취업
+  - 콘텐츠_마케팅
+  - 개발_코딩
+  - 생활_쇼핑
+  - 기타
 
 # 선택: 릴스 영상을 장면 이미지로 바꾸는 도구. 없으면 비워 둔다.
 # video_tool은 claude-video의 watch.py 경로, video_bin은 yt-dlp가 있는 폴더다.
@@ -28,3 +31,6 @@ video_bin: ""
 # true면 자료를 받으려고 작성자가 요구하는 댓글과 팔로우를 묻지 않고 한다.
 # 전용 계정일 때만 켠다. DM 보내기, 가입, 다운로드는 그대로 승인을 받는다.
 auto_engage: false
+
+# true면 끝난 릴스를 instagram_account의 '저장됨'에서 주제와 같은 이름의 컬렉션에 넣는다. Aside 전용.
+instagram_collections: false
