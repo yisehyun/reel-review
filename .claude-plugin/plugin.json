@@ -1,0 +1,8 @@
+{
+  "name": "reel-review",
+  "version": "0.4.0",
+  "description": "인스타그램 릴스에서 소개한 방법을 직접 해보고 쓸만한지 판정하는 Claude Code 스킬",
+  "author": {
+    "name": "reel-review"
+  }
+}

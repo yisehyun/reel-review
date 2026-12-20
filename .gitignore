@@ -1,0 +1,12 @@
+# 개인 설정과 조사 기록은 올리지 않는다
+reel-review.config.yaml
+credentials*.yaml
+.env*
+runs/
+reports/
+saved/
+queue.md
+later.md
+history.md
+*.zip
+.DS_Store

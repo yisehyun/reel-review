@@ -1,0 +1,8 @@
+{
+  "name": "reel-review",
+  "description": "릴스 판정 스킬",
+  "owner": { "name": "reel-review" },
+  "plugins": [
+    { "name": "reel-review", "source": "./", "description": "인스타그램 릴스에서 소개한 방법을 직접 해보고 쓸만한지 판정한다" }
+  ]
+}
